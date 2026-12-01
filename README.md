@@ -1,22 +1,29 @@
 # Salim Khan
+**Full-Stack Engineer | System Architecture | Cloud & Scalable Web Apps**
 
-**Full-Stack Developer | MERN Stack | Progressive Web Apps**
-
-I build fast, scalable, user-focused web applications with a strong emphasis on modern frontend experiences, efficient APIs, and clean, maintainable code.
+I design and build scalable, high-performance systems end to end, from data modeling and API design to cloud deployment and polished frontend and desktop experiences. I make architecture decisions that keep products fast, reliable, and maintainable as they grow.
 
 ## Skills
-
-- **Frontend:** React, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Material-UI
-- **Backend:** Node.js, Express.js, REST APIs, Authentication
-- **Databases:** MongoDB, PostgreSQL, Redis
-- **Tools:** Git, GitHub, Docker, Postman, VS Code
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Material-UI
+- **Desktop:** Electron.js
+- **Backend:** Node.js, Express.js, REST APIs, Authentication & Authorization
+- **Databases:** PostgreSQL, Oracle, MongoDB, Redis
+- **Cloud:** AWS, Google Cloud
+- **DevOps & Tools:** Docker, Git, GitHub, Postman
 
 ## What I Work On
+- Designing system architecture for web, desktop, and SaaS products, from data layer to UI
+- Choosing the right database for the job: relational integrity with PostgreSQL and Oracle, flexible documents with MongoDB
+- Building caching and performance layers with Redis, plus query and API optimization
+- Designing scalable REST APIs with clear boundaries, versioning, and contracts between services
+- Architecting secure authentication flows and role-based access control
+- Planning rendering strategy in Next.js (SSR, SSG, ISR) for speed and SEO
+- Building Progressive Web Apps with offline support, installability, and fast loading
+- Delivering cross-platform desktop apps with Electron that share code with the web stack
+- Containerizing services with Docker and deploying on AWS and Google Cloud
+- Building dashboards, admin panels, e-commerce platforms, and multi-tenant SaaS products
 
-- Building responsive, production-ready web apps with React and Next.js
-- Developing Progressive Web Apps with offline support, installability, and fast loading
-- Designing scalable REST APIs and backend logic with Node.js and Express
-- Creating secure authentication flows and user management systems
-- Working with MongoDB, PostgreSQL, and Redis for data modeling, caching, and performance
-- Building dashboards, admin panels, e-commerce features, and SaaS product experiences
-- Optimizing frontend performance, UX, and application responsiveness
+## Principles
+- Design for trade-offs, not trends
+- Start simple, scale when the data says so
+- Document decisions so the *why* outlives the code
